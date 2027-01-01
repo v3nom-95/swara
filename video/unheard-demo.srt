@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:06,310
+On average, it takes four to twelve years to be diagnosed with endometriosis.
+
+2
+00:00:06,872 --> 00:00:13,442
+Priya is fictional, but her story is not unusual. This is Unheard.
+
+3
+00:00:13,803 --> 00:00:17,248
+She tells it the way she would tell a friend.
+
+4
+00:00:18,849 --> 00:00:23,425
+Priya: I've had terrible period pain since I was fourteen.
+
+5
+00:00:23,425 --> 00:00:30,335
+Priya: The pain is so bad, I miss work every month. Painkillers don't help any more.
+
+6
+00:00:30,335 --> 00:00:33,566
+Priya: I've seen four doctors in six years.
+
+7
+00:00:34,896 --> 00:00:41,601
+Unheard writes down what she said, then turns it into a one page brief for her doctor.
+
+8
+00:00:45,274 --> 00:00:49,159
+Every clinical line links back to her own words.
+
+9
+00:00:49,159 --> 00:00:54,259
+If a line can't be traced to something she said, it is removed.
+
+10
+00:00:54,513 --> 00:00:57,763
+She takes the brief to her appointment.
+
+11
+00:00:58,925 --> 00:01:05,297
+Priya: Doctor, this pain is stopping me from working. I have written it all down.
+
+12
+00:01:06,054 --> 00:01:12,337
+Doctor: It's just period pain. Every woman has it. It will get better after marriage.
+
+13
+00:01:14,289 --> 00:01:20,924
+Now comes the part that makes Unheard different. She enters what the doctor said.
+
+14
+00:01:22,603 --> 00:01:29,523
+It checks that reply against published guidance, and gives her words she can use next time.
+
+15
+00:01:30,692 --> 00:01:37,407
+Every suggestion shows its source. Fixed rules choose the guidance, not AI.
+
+16
+00:01:39,459 --> 00:01:45,036
+Priya: Could this be endometriosis? What makes you think it is, or isn't?
+
+17
+00:01:45,036 --> 00:01:51,205
+Priya: If we are not going to look into it, please write the reason in my notes.
+
+18
+00:01:51,973 --> 00:01:53,758
+Doctor: That's a fair question.
+
+19
+00:01:53,758 --> 00:01:58,882
+Doctor: Let's book an ultrasound, and I will refer you to a gynaecologist.
+
+20
+00:02:04,453 --> 00:02:09,885
+When care is moving forward, Unheard doesn't tell her to argue.
+
+21
+00:02:09,885 --> 00:02:12,473
+It tells her what to ask next.
+
+22
+00:02:13,246 --> 00:02:15,934
+It works in other languages too.
+
+23
+00:02:15,934 --> 00:02:20,386
+This story is in Telugu, and the brief is in English.
+
+24
+00:02:23,386 --> 00:02:31,051
+With consent, anonymous reports could show whose symptoms are dismissed, and how long they wait.
+
+25
+00:02:31,051 --> 00:02:33,685
+The data shown here is synthetic.
+
+26
+00:02:38,727 --> 00:02:44,832
+And if symptoms could be an emergency, fixed safety rules say so straight away.
+
+27
+00:02:46,578 --> 00:02:50,908
+She was never silent. She was unheard.

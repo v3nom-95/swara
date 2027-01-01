@@ -1,0 +1,111 @@
+1
+00:00:00,001 --> 00:00:06,311
+On average, it takes four to twelve years to be diagnosed with endometriosis.
+
+2
+00:00:06,879 --> 00:00:13,449
+Priya is fictional, but her story is not unusual. This is Unheard.
+
+3
+00:00:15,686 --> 00:00:20,262
+Priya: I've had terrible period pain since I was fourteen.
+
+4
+00:00:20,262 --> 00:00:27,172
+Priya: The pain is so bad, I miss work every month. Painkillers don't help any more.
+
+5
+00:00:27,172 --> 00:00:30,403
+Priya: I've seen four doctors in six years.
+
+6
+00:00:32,902 --> 00:00:36,982
+Her words become a one page brief for her doctor.
+
+7
+00:00:37,241 --> 00:00:44,381
+Every line links back to something she said. If it can't be traced, it is removed.
+
+8
+00:00:46,033 --> 00:00:51,398
+At the appointment, she asks permission, then lets Unheard listen.
+
+9
+00:00:54,076 --> 00:00:59,984
+Priya: Doctor, I have severe period pain, and I miss work every month.
+
+10
+00:00:59,984 --> 00:01:02,611
+Priya: Could this be endometriosis?
+
+11
+00:01:03,161 --> 00:01:07,033
+Doctor: It's just period pain. Every woman has it.
+
+12
+00:01:07,583 --> 00:01:10,835
+Priya: But painkillers don't help any more.
+
+13
+00:01:11,385 --> 00:01:16,348
+Doctor: Take these tablets for three days. It will get better after marriage.
+
+14
+00:01:19,865 --> 00:01:22,591
+Unheard works out who said what.
+
+15
+00:01:22,591 --> 00:01:27,874
+It finds what she was told, and the questions nobody answered.
+
+16
+00:01:30,148 --> 00:01:36,857
+Then it checks that reply against published guidance, and gives her words for next time.
+
+17
+00:01:37,623 --> 00:01:43,733
+Fixed rules choose the guidance, not AI. And every source is shown.
+
+18
+00:01:49,960 --> 00:01:57,431
+Priya: Last time, you said this was normal. What makes you think it isn't endometriosis?
+
+19
+00:01:57,982 --> 00:01:59,622
+Doctor: That's a fair question.
+
+20
+00:01:59,622 --> 00:02:05,971
+Doctor: Let's book a pelvic ultrasound for next Tuesday, and I will refer you to a gynaecologist.
+
+21
+00:02:05,971 --> 00:02:08,825
+Doctor: Come back in two weeks with the results.
+
+22
+00:02:13,063 --> 00:02:16,077
+This time, she is being followed up.
+
+23
+00:02:16,077 --> 00:02:22,442
+Every appointment joins her private record, and promises become a checklist.
+
+24
+00:02:22,694 --> 00:02:26,673
+If she forgets something, she can just ask.
+
+25
+00:02:28,249 --> 00:02:32,149
+The answer comes with the doctor's exact words.
+
+26
+00:02:33,111 --> 00:02:39,138
+With consent, anonymous reports could show whose symptoms are dismissed.
+
+27
+00:02:39,138 --> 00:02:41,900
+The data shown here is synthetic.
+
+28
+00:02:43,074 --> 00:02:47,404
+She was never silent. She was unheard.

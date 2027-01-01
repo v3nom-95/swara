@@ -1,0 +1,15 @@
+{
+  "name": "swara",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turns a woman's own words into evidence a doctor can act on.",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "data": "node scripts/make-synthetic.js",
+    "eval": "node scripts/eval.js",
+    "verify-sources": "node scripts/verify-sources.js"
+  },
+  "engines": { "node": ">=22.13" }
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Swara</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="rail">
+  <a class="brand" href="#speak">Swara</a>
+  <nav aria-label="Steps">
+    <a href="#speak"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4"/></svg><span class="full">Speak</span><span class="short">Speak</span></a>
+    <a href="#brief"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span class="full">Brief</span><span class="short">Brief</span></a>
+    <a href="#visit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h11v8H8l-4 3zM18 9h2v11l-4-3h-6v-1"/></svg><span class="full">Appointment</span><span class="short">Visit</span></a>
+    <a href="#challenge" class="more"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg><span class="full">Next step</span><span class="short">Next step</span></a>
+    <a href="#diary"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M9 19V5M14 19v-7M19 19V8"/></svg><span class="full">Pain diary</span><span class="short">Diary</span></a>
+    <a href="#record"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/></svg><span class="full">My record</span><span class="short">Record</span></a>
+    <a href="#reveal" class="more"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 14.5a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/></svg><span class="full">Reveal</span><span class="short">Reveal</span></a>
+  </nav>
+  <div class="railfoot"><span id="aistate"></span><button id="theme" class="quiet" type="button">Dark mode</button><button id="wipe" class="quiet" type="button">Delete my data</button></div>
+</aside>
+<header class="topbar"><a class="brand" href="#speak">Swara</a><button id="menu" class="iconbtn" type="button" aria-label="Menu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header>
+<dialog id="sheetmenu" aria-label="Menu">
+  <div class="menulinks"><a href="#challenge"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>What to say next</a><a href="#reveal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6zM12 14.5a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/></svg>Who gets dismissed</a></div>
+  <form id="keyform" hidden><label for="key">Groq AI key</label><p class="note">Turns on voice and AI. Stored encrypted on this phone, and sent only to Groq.</p><div class="row"><input id="key" type="password" autocomplete="off" placeholder="gsk_…"><button class="primary" type="submit">Save</button></div><p id="keynote" class="note" role="status"></p></form>
+  <div class="row"><button id="theme2" class="secondary" type="button">Dark mode</button><button id="wipe2" class="secondary" type="button">Delete my data</button></div>
+  <button id="closemenu" class="primary" type="button">Close</button>
+</dialog>
+<div class="page">
+<div id="alerts" aria-live="assertive"></div>
+<main>
+  <section id="speak">
+    <h1>Say it the way you’d tell a friend.</h1>
+    <p class="lead">Your words become one page your doctor can act on.</p>
+    <div class="speakcols"><div class="composer">
+      <div class="mic"><button id="rec" class="orb" type="button" aria-label="Record"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-mic" d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4"/><rect class="i-stop" x="7" y="7" width="10" height="10" rx="2"/></svg></button>
+        <div class="micside"><canvas id="wave" height="56"></canvas><span id="recnote" role="status">Tap to speak, or type below</span></div>
+        <label class="inline">Language <select id="lang"></select></label></div>
+      <label for="story" class="sr">What have you been feeling?</label>
+      <textarea id="story" class="voice" rows="5" maxlength="6000" placeholder="What does it feel like? When did it start? What does it stop you from doing?"></textarea>
+      <div class="row"><span class="samples">Fictional examples:
+        <button type="button" class="link" data-sample="priya">Priya</button><button type="button" class="link" data-sample="hi">हिन्दी</button><button type="button" class="link" data-sample="te">తెలుగు</button><button type="button" class="link" data-sample="heart">Meera, chest tightness</button></span>
+        <button id="make" class="primary push" type="button">Create my brief</button></div>
+    </div>
+    <aside id="body" class="bodycard"></aside></div>
+    <p class="note" id="privacy"></p>
+  </section>
+
+  <section id="brief" hidden>
+    <div class="head"><div><h1>Your brief</h1><p class="lead">Tap any line to see the words it came from.</p></div>
+      <div class="row"><button id="print" class="secondary" type="button">Print or save as PDF</button><a class="button primary" href="#visit">Go to appointment</a></div></div>
+    <p id="briefnote" class="note"></p>
+    <div class="cols"><div class="source"><h2>Your words</h2><div id="transcript" class="voice"></div><div id="gaps"></div></div><article id="sheet" class="sheet"></article></div>
+  </section>
+
+  <section id="visit" hidden>
+    <div id="visitstart">
+      <h1>Bring Swara into the room.</h1>
+      <p class="lead">It remembers the appointment, so you can listen.</p>
+      <div class="consent">
+        <h2>Ask first</h2>
+        <p class="ask voice">“Is it okay if I record this, so I don’t forget anything?”</p>
+        <label class="tick"><input type="checkbox" id="agreed"> The doctor said yes</label>
+        <div class="row"><button id="vrec" class="primary big" type="button" disabled>Record the appointment</button><button id="vtype" class="secondary" type="button" disabled>Paste what was said</button></div>
+        <p class="note">If they say no, that’s fine. <a href="#challenge">Write down what you remember</a> instead.</p>
+      </div>
+      <form id="vform" hidden><label for="vtext">What was said</label><textarea id="vtext" class="voice" rows="6" maxlength="12000"></textarea><div class="row"><button id="vread" class="primary" type="submit">Read this conversation</button><span id="vnote" class="note" role="status"></span></div></form>
+    </div>
+    <div id="visitview" hidden></div>
+  </section>
+
+  <section id="challenge" hidden>
+    <h1>What did the doctor say?</h1>
+    <p class="lead">Use their words if you remember them.</p>
+    <div class="composer">
+      <label for="said" class="sr">What the doctor said</label>
+      <textarea id="said" class="voice" rows="2" maxlength="2000" placeholder="“It’s just period pain. Every woman has it.”"></textarea>
+      <div id="chips" class="chips" role="group" aria-label="Or pick what you heard"></div>
+      <div class="row"><button id="check" class="primary" type="button">Check this against guidance</button></div>
+    </div>
+    <div id="result" aria-live="polite"></div>
+  </section>
+
+  <section id="diary" hidden>
+    <div class="head"><div><h1>How was today?</h1><p class="lead">Ten seconds a day. Patterns are harder to dismiss.</p></div><button id="exdiary" class="secondary" type="button">Fill with example days</button></div>
+    <form id="day" class="daycard">
+      <div class="dial"><output id="painout">0</output><span id="painword">No pain</span></div>
+      <div class="dayin"><label for="pain" class="sr">Pain today, 0 to 10</label><input id="pain" type="range" min="0" max="10" value="0"><div class="ends"><span>None</span><span>Worst imaginable</span></div>
+        <div class="chips"><button type="button" data-tag="period" aria-pressed="false">On my period</button><button type="button" data-tag="missed" aria-pressed="false">Missed work or study</button><button type="button" data-tag="meds" aria-pressed="false">Took pain relief</button></div>
+        <div class="row"><input id="daynote" type="text" maxlength="160" placeholder="Anything else? (optional)" aria-label="Note"><button class="primary" type="submit">Save today</button></div></div>
+    </form>
+    <div id="diaryview"></div>
+  </section>
+
+  <section id="record" hidden>
+    <h1>My record</h1>
+    <form id="ask" class="askbar"><label for="q" class="sr">Ask your record</label><input id="q" type="text" maxlength="300" placeholder="Ask anything from your visits: when is my scan?" autocomplete="off"><button class="primary" type="submit">Ask</button></form>
+    <div id="answer" aria-live="polite"></div>
+    <div class="reccols"><div><h2>Timeline</h2><ol id="timeline"></ol></div><div id="open"></div></div>
+  </section>
+
+  <section id="reveal" hidden>
+    <h1>Who gets told “it’s normal”?</h1><p class="lead">What changes when dismissal is counted.</p>
+    <div class="row filters">
+      <label class="inline">Data <select id="src"><option value="synthetic">Synthetic demo data</option><option value="real">Shared by users</option></select></label>
+      <label class="inline">Condition <select id="topic"><option value="">All</option><option value="endometriosis">Endometriosis symptoms</option><option value="pcos">PCOS symptoms</option><option value="bleeding">Heavy bleeding</option><option value="heart">Heart symptoms</option></select></label>
+    </div>
+    <div id="dash"></div>
+  </section>
+</main>
+<footer>Swara is a hackathon prototype. It does not diagnose, and it is not a substitute for medical care. In an emergency call 112 (India) or your local number.</footer>
+</div>
+<div id="room" role="dialog" aria-modal="true" aria-labelledby="roomt" hidden>
+  <div class="roomin"><p id="roomt">Listening to your appointment</p><div id="clock">0:00</div><canvas id="roomwave" height="120"></canvas><button id="roomstop" class="stop" type="button">Stop and read it back</button><p id="roomnote" role="status">You can put the phone down.</p></div>
+</div>
+<div id="tip" role="tooltip" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

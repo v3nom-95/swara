@@ -1,0 +1,223 @@
+1
+00:00:00,504 --> 00:00:04,722
+Around one in ten women of reproductive age has endometriosis.
+
+2
+00:00:04,722 --> 00:00:08,669
+On average, it takes four to twelve years to be diagnosed.
+
+3
+00:00:09,253 --> 00:00:12,556
+Too often, the answer they hear is: it's just period pain.
+
+4
+00:00:13,337 --> 00:00:15,160
+This is Swara. It means voice.
+
+5
+00:00:15,160 --> 00:00:19,051
+It turns a woman's own words into something a doctor can act on.
+
+6
+00:00:19,693 --> 00:00:23,933
+She speaks. She gets a one page brief. She has support at the appointment.
+
+7
+00:00:23,933 --> 00:00:25,365
+And she keeps the record.
+
+8
+00:00:26,493 --> 00:00:29,983
+Meet Priya. She's fictional, but her story isn't unusual.
+
+9
+00:00:29,983 --> 00:00:33,228
+She taps once, and talks the way she'd tell a friend.
+
+10
+00:00:34,835 --> 00:00:38,014
+Priya: I've had terrible period pain since I was fourteen.
+
+11
+00:00:38,014 --> 00:00:42,813
+Priya: The pain is so bad, I miss work every month. Painkillers don't help any more.
+
+12
+00:00:42,813 --> 00:00:45,057
+Priya: I've seen four doctors in six years.
+
+13
+00:00:47,588 --> 00:00:50,792
+She can also tap where it hurts, and say how bad it gets.
+
+14
+00:00:51,570 --> 00:00:55,678
+Swara turns all of that into one page, in the language doctors use.
+
+15
+00:00:55,933 --> 00:00:58,637
+Point at any line, and her own words light up.
+
+16
+00:00:58,637 --> 00:01:01,636
+If a quote isn't in her story, the line is removed.
+
+17
+00:01:05,728 --> 00:01:09,190
+Between visits, a pain diary takes ten seconds a day.
+
+18
+00:01:09,190 --> 00:01:13,305
+In this example data, the pain clearly peaks during her period.
+
+19
+00:01:14,547 --> 00:01:16,380
+That pattern goes into the brief too.
+
+20
+00:01:19,082 --> 00:01:22,526
+At the appointment, she asks the doctor's permission first.
+
+21
+00:01:22,526 --> 00:01:25,678
+Then Swara listens, so she doesn't have to take notes.
+
+22
+00:01:28,779 --> 00:01:33,229
+Priya: Doctor, I have severe period pain, and I miss work every month.
+
+23
+00:01:33,229 --> 00:01:35,206
+Priya: Could this be endometriosis?
+
+24
+00:01:35,757 --> 00:01:38,573
+Doctor: It's just period pain. Every woman has it.
+
+25
+00:01:39,123 --> 00:01:41,348
+Priya: But painkillers don't help any more.
+
+26
+00:01:41,899 --> 00:01:45,909
+Doctor: Take these tablets for three days. It will get better after marriage.
+
+27
+00:01:50,529 --> 00:01:52,357
+Swara works out who said what.
+
+28
+00:01:52,357 --> 00:01:56,135
+It shows what she was told, and the questions nobody answered.
+
+29
+00:01:59,724 --> 00:02:05,056
+Next, it compares that reply with published guidance, and gives her words to use next time.
+
+30
+00:02:06,933 --> 00:02:11,723
+AI doesn't choose the guidance. Fixed rules do, and every source is linked.
+
+31
+00:02:13,411 --> 00:02:15,177
+So Priya goes back, prepared.
+
+32
+00:02:18,689 --> 00:02:24,039
+Priya: Last time, you said this was normal. What makes you think it isn't endometriosis?
+
+33
+00:02:24,590 --> 00:02:26,048
+Doctor: That's a fair question.
+
+34
+00:02:26,048 --> 00:02:31,692
+Doctor: Let's book a pelvic ultrasound for next Tuesday, and I will refer you to a gynaecologist.
+
+35
+00:02:31,692 --> 00:02:34,228
+Doctor: Come back in two weeks with the results.
+
+36
+00:02:38,769 --> 00:02:40,909
+This time, she's being followed up.
+
+37
+00:02:40,909 --> 00:02:44,395
+Every test, referral and return date joins her checklist.
+
+38
+00:02:44,647 --> 00:02:47,012
+And if she forgets something, she can just ask.
+
+39
+00:02:48,705 --> 00:02:51,660
+The answer comes back with the doctor's exact words.
+
+40
+00:02:54,100 --> 00:02:55,767
+Some symptoms can't wait.
+
+41
+00:02:55,767 --> 00:03:00,237
+Meera, also fictional, describes chest tightness and an aching arm.
+
+42
+00:03:00,237 --> 00:03:03,840
+Fixed safety rules tell her to get emergency help now.
+
+43
+00:03:06,723 --> 00:03:08,704
+Swara is also an Android app.
+
+44
+00:03:08,704 --> 00:03:15,195
+Here, a story written in Telugu becomes an English brief, with her Telugu words kept beside it.
+
+45
+00:03:15,960 --> 00:03:20,882
+Her record is saved on her own phone. Only what the AI needs to read is sent.
+
+46
+00:03:22,507 --> 00:03:27,980
+And if women choose to share, anonymous reports could show whose symptoms get dismissed.
+
+47
+00:03:27,980 --> 00:03:30,966
+This dashboard uses synthetic data, and says so.
+
+48
+00:03:32,233 --> 00:03:35,743
+Here's how it works. Whisper turns speech into text.
+
+49
+00:03:35,743 --> 00:03:38,038
+An open AI model on Groq reads it.
+
+50
+00:03:38,038 --> 00:03:43,844
+Then our own code checks every quote, watches for emergencies, and picks the guidance.
+
+51
+00:03:44,095 --> 00:03:48,014
+If the AI is unavailable, a built-in phrase list takes over.
+
+52
+00:03:49,279 --> 00:03:50,757
+Swara doesn't diagnose.
+
+53
+00:03:50,757 --> 00:03:57,894
+Before real patients use it, clinicians must review its rules, and native speakers must check its translations.
+
+54
+00:03:59,264 --> 00:04:00,430
+Swara means voice.
+
+55
+00:04:00,430 --> 00:04:01,792
+She was never silent.
+
+56
+00:04:01,792 --> 00:04:02,829
+She was unheard.
